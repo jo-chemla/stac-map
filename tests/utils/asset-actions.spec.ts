@@ -118,15 +118,11 @@ describe("getAssetViewers", () => {
     );
   });
 
-  it("offers the 3D Tiles viewers", () => {
+  it("offers the 3D Tiles viewer", () => {
     const href = "https://example.com/tileset.json";
     expect(ids(href, "application/3dtiles+json")).toEqual([
       "cesium-sandcastle",
-      "3d-tiles-renderer",
     ]);
-    expect(urlOf("3d-tiles-renderer", href, "application/3dtiles+json")).toBe(
-      "https://nasa-ammos.github.io/3DTilesRendererJS/three/index.html#https://example.com/tileset.json"
-    );
     const sandcastle = urlOf(
       "cesium-sandcastle",
       href,

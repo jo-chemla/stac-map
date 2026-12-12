@@ -257,22 +257,23 @@ export const ASSET_VIEWERS: AssetViewer[] = [
       }),
   },
   {
-    // First for 3D Tiles: it flies to the tileset once loaded.
+    // Flies to the tileset once loaded.
     id: "cesium-sandcastle",
     name: "Cesium Sandcastle",
     types: TILES_3D,
     url: cesiumSandcastleUrl,
   },
-  {
-    // Its hosted example does not frame the tileset (fixed camera at 400,400,400
-    // around the recentred tileset, no URL parameter for it), see
-    // https://github.com/NASA-AMMOS/3DTilesRendererJS/blob/master/example/three/index.js
-    id: "3d-tiles-renderer",
-    name: "3DTilesRendererJS",
-    types: TILES_3D,
-    url: (href) =>
-      `https://nasa-ammos.github.io/3DTilesRendererJS/three/index.html#${href}`,
-  },
+  // Set aside: 3DTilesRendererJS's hosted example does not frame the tileset
+  // (fixed camera at 400,400,400 around the recentred tileset, no URL parameter
+  // for it), so most tilesets open out of view. See
+  // https://github.com/NASA-AMMOS/3DTilesRendererJS/blob/master/example/three/index.js
+  // {
+  //   id: "3d-tiles-renderer",
+  //   name: "3DTilesRendererJS",
+  //   types: TILES_3D,
+  //   url: (href) =>
+  //     `https://nasa-ammos.github.io/3DTilesRendererJS/three/index.html#${href}`,
+  // },
   {
     // viewer.copc.io redirects here. Reads `r` (comma-separated list).
     id: "eptium",
